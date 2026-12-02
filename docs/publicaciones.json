@@ -1,5 +1,50 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/02/44614/01/2913698.pdf",
+    "fecha": "2026-12-02",
+    "titulo": "CVE 2913698 MINISTERIO DE HACIENDA DETERMINA EL COMPONENTE VARIABLE PARA EL CÁLCULO DEL IMPUESTO ESPECÍFICO ESTABLECIDO EN LA LEY N° 18.502 N",
+    "keywords": [
+      "utm"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/02/44614/01/2910902.pdf",
+    "fecha": "2026-12-02",
+    "titulo": "CVE 2910902 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2910902.geojson",
+    "vertice_count": 1
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/02/44614/01/2910903.pdf",
+    "fecha": "2026-12-02",
+    "titulo": "CVE 2910903 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2910903.geojson",
+    "vertice_count": 1
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/01/44613/01/2908240.pdf",
+    "fecha": "2026-12-01",
+    "titulo": "CVE 2908240 MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/30/44612/01/2908546.pdf",
     "fecha": "2026-11-30",
     "titulo": "CVE 2908546 MINISTERIO DE DESARROLLO SOCIAL Y FAMILIA S",
