@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2914553 MINISTERIO DE AGRICULTURA S",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914553.pdf",
+        "fecha": "2026-12-09",
+        "vertice_count": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.610577,
+              -33.553307
+            ],
+            [
+              -76.610577,
+              -33.553307
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

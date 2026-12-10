@@ -1,5 +1,99 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2916834.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2916834 MINISTERIO DE HACIENDA DETERMINA EL COMPONENTE VARIABLE PARA EL CÁLCULO DEL IMPUESTO ESPECÍFICO ESTABLECIDO EN LA LEY N° 18.502 N",
+    "keywords": [
+      "utm"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910949.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2910949 MINISTERIO DE OBRAS PÚBLICAS REGULARIZA DESIGNACIÓN EN COMISIÓN DE SERVICIOS A JAPÓN Y COREA DEL SUR AL SEÑOR SUBSECRETARIO DE OBRAS PÚBLICAS N",
+    "keywords": [
+      "recursos hídricos"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914553.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2914553 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2914553.geojson",
+    "vertice_count": 1
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914554.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2914554 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2914554.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914535.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2914535 MINISTERIO DEL MEDIO AMBIENTE DA INICIO A PROCEDIMIENTO DE HOMOLOGACIÓN DEL SANTUARIO DE LA NATURALEZA ESTERO DERECHO, DE CONFORMIDAD CON LO DISPUESTO EN EL ARTÍCULO QUINTO TRANSITORIO DE LA LEY N° 21.600, E INSTRUYE UN PERÍODO DE INFORMA",
+    "keywords": [
+      "parque nacional",
+      "reserva nacional",
+      "monumento natural",
+      "santuario de la naturaleza"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914542.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2914542 MINISTERIO DEL MEDIO AMBIENTE DA INICIO A PROCEDIMIENTO DE HOMOLOGACIÓN DEL SANTUARIO DE LA NATURALEZA PREDIO LOS NOGALES, DE CONFORMIDAD CON LO DISPUESTO EN EL ARTÍCULO QUINTO TRANSITORIO DE LA LEY Nº 21.600, E INSTRUYE UN PERIODO DE INF",
+    "keywords": [
+      "parque nacional",
+      "reserva nacional",
+      "monumento natural",
+      "santuario de la naturaleza"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914548.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2914548 MINISTERIO DEL MEDIO AMBIENTE DA INICIO A PROCEDIMIENTO DE HOMOLOGACIÓN DE LA RESERVA MARINA LA PUNTILLA - PLAYA CHINCHORRO, DE CONFORMIDAD CON LO DISPUESTO EN EL ARTÍCULO QUINTO TRANSITORIO DE LA LEY Nº 21.600, E INSTRUYE UN PERIODO DE I",
+    "keywords": [
+      "parque nacional",
+      "reserva nacional",
+      "monumento natural"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914550.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2914550 MINISTERIO DEL MEDIO AMBIENTE DA INICIO A PROCEDIMIENTO DE HOMOLOGACIÓN DEL SANTUARIO DE LA NATURALEZA HUMEDAL DE CUTIPAY, DE CONFORMIDAD CON LO DISPUESTO EN EL ARTÍCULO QUINTO TRANSITORIO DE LA LEY N° 21.600, E INSTRUYE UN PERIODO DE INF",
+    "keywords": [
+      "humedal",
+      "parque nacional",
+      "reserva nacional",
+      "monumento natural",
+      "santuario de la naturaleza"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2916629.pdf",
+    "fecha": "2026-12-09",
+    "titulo": "CVE 2916629 MUNICIPALIDAD DE PEDRO AGUIRRE CERDA APRUEBA ENMIENDA Nº 1 AL PLAN REGULADOR COMUNAL DE PEDRO AGUIRRE CERDA N",
+    "keywords": [
+      "polígono"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/04/44616/01/2910686.pdf",
     "fecha": "2026-12-04",
     "titulo": "CVE 2910686 MINISTERIO DE VIVIENDA Y URBANISMO S",
