@@ -1,5 +1,78 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2913589.pdf",
+    "fecha": "2026-12-11",
+    "titulo": "CVE 2913589 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2913589.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2913588.pdf",
+    "fecha": "2026-12-11",
+    "titulo": "CVE 2913588 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2913588.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2913599.pdf",
+    "fecha": "2026-12-11",
+    "titulo": "CVE 2913599 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2913599.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2913600.pdf",
+    "fecha": "2026-12-11",
+    "titulo": "CVE 2913600 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2913600.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2913353.pdf",
+    "fecha": "2026-12-11",
+    "titulo": "CVE 2913353 MINISTERIO DE ENERGÍA FIJA DERECHOS Y CONDICIONES DE EJECUCIÓN Y EXPLOTACIÓN Y FIJA EMPRESAS ADJUDICATARIAS DE LA CONSTRUCCIÓN Y EJECUCIÓN DE LAS OBRAS CONTEMPLADAS EN LOS DECRETOS EXENTOS N° 13, DE 2025, Y N° 58, DE 2024, AMBOS DEL MINIS",
+    "keywords": [
+      "coordenadas",
+      "vértices"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2917466.pdf",
+    "fecha": "2026-12-11",
+    "titulo": "CVE 2917466 MINISTERIO DEL MEDIO AMBIENTE ESTABLECE PROGRAMA DE REGULACIÓN AMBIENTAL PARA EL BIENIO 2026-2027 (R",
+    "keywords": [
+      "humedal",
+      "parque nacional",
+      "sbap",
+      "aguas subterráneas",
+      "recursos hídricos"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2914882.pdf",
     "fecha": "2026-12-10",
     "titulo": "CONTINGENCIAS E INCIDENTES A TRAVÉS DEL SISTEMA DE SEGUIMIENTO AMBIENTAL, RESPECTO DE TITULARES DE RESOLUCIONES DE CALIFICACIÓN AMBIENTAL ASOCIADAS A CENTROS DE ENGORDA DE SALMONES, EN EL MARCO DE EVENTUAL FLORECIMIENTO DE ALGAS NOCIVAS Y MORTALIDAD ",
