@@ -1,5 +1,46 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2918459.pdf",
+    "fecha": "2026-12-17",
+    "titulo": "CVE 2918459 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2918459.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2918793.pdf",
+    "fecha": "2026-12-17",
+    "titulo": "CVE 2918793 MINISTERIO DEL MEDIO AMBIENTE COMPLEMENTA RESOLUCIÓN N° 5.573 EXENTA, DE 2 DE OCTUBRE DE 2026, DEL MINISTERIO DEL MEDIO AMBIENTE, QUE DISPONE LA REALIZACIÓN DE UN PROCESO DE CONSULTA A PUEBLOS INDÍGENAS, INICIA PROCEDIMIENTO ADMINISTRATIV",
+    "keywords": [
+      "parque nacional"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2914206.pdf",
+    "fecha": "2026-12-17",
+    "titulo": "CVE 2914206 MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2914207.pdf",
+    "fecha": "2026-12-17",
+    "titulo": "CVE 2914207 MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2917350.pdf",
     "fecha": "2026-12-16",
     "titulo": "CVE 2917350 MINISTERIO DE DEFENSA NACIONAL S",
