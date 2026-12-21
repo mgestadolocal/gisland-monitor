@@ -1,5 +1,50 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/21/44629/01/2920284.pdf",
+    "fecha": "2026-12-21",
+    "titulo": "CVE 2920284 MINISTERIO DE OBRAS PÚBLICAS DECLARA CAMINO NACIONAL LONGITUDINAL RUTA 7, CARRETERA AUSTRAL",
+    "keywords": [
+      "coordenadas"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/21/44629/01/2917477.pdf",
+    "fecha": "2026-12-21",
+    "titulo": "CVE 2917477 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2917477.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/21/44629/01/2917478.pdf",
+    "fecha": "2026-12-21",
+    "titulo": "CVE 2917478 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2917478.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/21/44629/01/2917432.pdf",
+    "fecha": "2026-12-21",
+    "titulo": "CVE 2917432 MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO S",
+    "keywords": [
+      "polígono",
+      "delimitación",
+      "utm",
+      "coordenadas"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2918459.pdf",
     "fecha": "2026-12-17",
     "titulo": "CVE 2918459 MINISTERIO DE AGRICULTURA S",
