@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2921120 MINISTERIO DE VIVIENDA Y URBANISMO APRUEBA PLAN SECCIONAL DE ZONA DE REMODELACIÓN Y FIJA ZONA DE REMODELACIÓN SECTOR CERRO COLORADO, COMUNA DE LAS CONDES, DE LA REGIÓN METROPOLITANA DE SANTIAGO S",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2921120.pdf",
+        "fecha": "2026-12-23",
+        "vertice_count": 11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.586665,
+              -33.406933
+            ],
+            [
+              -70.586409,
+              -33.407008
+            ],
+            [
+              -70.586226,
+              -33.407011
+            ],
+            [
+              -70.585934,
+              -33.406942
+            ],
+            [
+              -70.583507,
+              -33.405927
+            ],
+            [
+              -70.581795,
+              -33.405218
+            ],
+            [
+              -70.580992,
+              -33.4054
+            ],
+            [
+              -70.582639,
+              -33.406064
+            ],
+            [
+              -70.58564,
+              -33.407325
+            ],
+            [
+              -70.587005,
+              -33.407884
+            ],
+            [
+              -70.586855,
+              -33.407291
+            ],
+            [
+              -70.586665,
+              -33.406933
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

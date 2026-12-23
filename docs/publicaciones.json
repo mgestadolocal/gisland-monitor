@@ -1,5 +1,42 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2924263.pdf",
+    "fecha": "2026-12-23",
+    "titulo": "CVE 2924263 MINISTERIO DE HACIENDA DETERMINA EL COMPONENTE VARIABLE PARA EL CÁLCULO DEL IMPUESTO ESPECÍFICO ESTABLECIDO EN LA LEY N° 18.502 N",
+    "keywords": [
+      "utm"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2921120.pdf",
+    "fecha": "2026-12-23",
+    "titulo": "CVE 2921120 MINISTERIO DE VIVIENDA Y URBANISMO APRUEBA PLAN SECCIONAL DE ZONA DE REMODELACIÓN Y FIJA ZONA DE REMODELACIÓN SECTOR CERRO COLORADO, COMUNA DE LAS CONDES, DE LA REGIÓN METROPOLITANA DE SANTIAGO S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2921120.geojson",
+    "vertice_count": 11
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2917926.pdf",
+    "fecha": "2026-12-23",
+    "titulo": "I SECCIÓN LEYES, REGLAMENTOS, DECRETOS Y RESOLUCIONES DE ORDEN GENERAL N",
+    "keywords": [
+      "utm"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2921306.pdf",
+    "fecha": "2026-12-23",
+    "titulo": "I SECCIÓN LEYES, REGLAMENTOS, DECRETOS Y RESOLUCIONES DE ORDEN GENERAL N",
+    "keywords": [
+      "humedal"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/22/44630/01/2919329.pdf",
     "fecha": "2026-12-22",
     "titulo": "CVE 2919329 MUNICIPALIDAD DE SAN JUAN DE LA COSTA APRUEBA CAMBIO DE DENOMINACIÓN DE CALLE SIMPSON POR CALLE TRANALLAKIN, SECTOR MAICOLPUÉ, COMUNA DE SAN JUAN DE LA COSTA N",
