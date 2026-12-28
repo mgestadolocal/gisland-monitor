@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2922350 MINISTERIO DE AGRICULTURA S",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2922350.pdf",
+        "fecha": "2026-12-28",
+        "vertice_count": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.497096,
+              -27.328067
+            ],
+            [
+              -70.501917,
+              -27.31759
+            ],
+            [
+              -76.497096,
+              -27.328067
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
