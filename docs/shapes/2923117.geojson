@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2923117 MINISTERIO DE AGRICULTURA S",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923117.pdf",
+        "fecha": "2026-12-29",
+        "vertice_count": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.351416,
+              -27.386258
+            ],
+            [
+              -70.360258,
+              -27.38248
+            ],
+            [
+              -76.351416,
+              -27.386258
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

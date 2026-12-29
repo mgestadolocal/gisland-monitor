@@ -1,5 +1,44 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923117.pdf",
+    "fecha": "2026-12-29",
+    "titulo": "CVE 2923117 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2923117.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923070.pdf",
+    "fecha": "2026-12-29",
+    "titulo": "CVE 2923070 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2923070.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923071.pdf",
+    "fecha": "2026-12-29",
+    "titulo": "CVE 2923071 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2923071.geojson",
+    "vertice_count": 2
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2922350.pdf",
     "fecha": "2026-12-28",
     "titulo": "CVE 2922350 MINISTERIO DE AGRICULTURA S",

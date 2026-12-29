@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2923070 MINISTERIO DE AGRICULTURA S",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923070.pdf",
+        "fecha": "2026-12-29",
+        "vertice_count": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.071805,
+              -30.822066
+            ],
+            [
+              -71.117099,
+              -30.839411
+            ],
+            [
+              -77.071805,
+              -30.822066
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
