@@ -1,5 +1,130 @@
 [
   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2921515.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "I SECCIÓN LEYES, REGLAMENTOS, DECRETOS Y RESOLUCIONES DE ORDEN GENERAL N",
+    "keywords": [
+      "humedal",
+      "coordenadas"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2927601.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "I SECCIÓN LEYES, REGLAMENTOS, DECRETOS Y RESOLUCIONES DE ORDEN GENERAL N",
+    "keywords": [
+      "utm"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925102.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2925102 MINISTERIO DE VIVIENDA Y URBANISMO S",
+    "keywords": [
+      "polígono"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925028.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2925028 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2925028.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925029.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2925029 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2925029.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925018.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2925018 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2925018.geojson",
+    "vertice_count": 2
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925019.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2925019 MINISTERIO DE AGRICULTURA S",
+    "keywords": [
+      "polígono",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2925019.geojson",
+    "vertice_count": 1
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2927766.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2927766 MINISTERIO DEL MEDIO AMBIENTE APRUEBA REGLAMENTO PARA LA EVALUACIÓN AMBIENTAL ESTRATÉGICA N",
+    "keywords": [
+      "humedal"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2924352.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2924352 MINISTERIO DEL MEDIO AMBIENTE DA CUMPLIMIENTO A SENTENCIA DEL ILUSTRE SEGUNDO TRIBUNAL AMBIENTAL DE FECHA 2 DE DICIEMBRE DE 2022 EN AUTOS ROL R-341-2022 Y RECONOCE HUMEDAL URBANO ESTERO LO GODOY Y PEJERREYES (R",
+    "keywords": [
+      "humedal",
+      "polígono",
+      "cartografía",
+      "delimitación",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ],
+    "geojson": "shapes/2924352.geojson",
+    "vertice_count": 15
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2924355.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2924355 MINISTERIO DEL MEDIO AMBIENTE DA CUMPLIMIENTO A SENTENCIA DEL ILUSTRE TERCER TRIBUNAL AMBIENTAL EN AUTOS ROL R-1-2023, Y RECONOCE LA LAGUNA N° 23 Y SU CANAL DE CONEXIÓN COMO PARTE DEL HUMEDAL URBANO",
+    "keywords": [
+      "humedal",
+      "polígono",
+      "cartografía",
+      "delimitación",
+      "aguas subterráneas",
+      "recursos hídricos",
+      "utm",
+      "coordenadas",
+      "vértices"
+    ]
+  },
+  {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2927469.pdf",
+    "fecha": "2026-12-31",
+    "titulo": "CVE 2927469 MUNICIPALIDAD DE PUCHUNCAVÍ MODIFICA LA PLANTA DE PERSONAL DE LA MUNICIPALIDAD DE PUCHUNCAVÍ N",
+    "keywords": [
+      "delimitación"
+    ]
+  },
+  {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/30/44636/01/2927424.pdf",
     "fecha": "2026-12-30",
     "titulo": "CVE 2927424 MINISTERIO DE HACIENDA DETERMINA EL COMPONENTE VARIABLE PARA EL CÁLCULO DEL IMPUESTO ESPECÍFICO ESTABLECIDO EN LA LEY N° 18.502 N",

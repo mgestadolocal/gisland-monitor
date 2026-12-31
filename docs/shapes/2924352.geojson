@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2924352 MINISTERIO DEL MEDIO AMBIENTE DA CUMPLIMIENTO A SENTENCIA DEL ILUSTRE SEGUNDO TRIBUNAL AMBIENTAL DE FECHA 2 DE DICIEMBRE DE 2022 EN AUTOS ROL R-341-2022 Y RECONOCE HUMEDAL URBANO ESTERO LO GODOY Y PEJERREYES (R",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2924352.pdf",
+        "fecha": "2026-12-31",
+        "vertice_count": 15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.399517,
+              -33.041357
+            ],
+            [
+              -71.398902,
+              -33.044335
+            ],
+            [
+              -71.397289,
+              -33.045647
+            ],
+            [
+              -71.395868,
+              -33.046567
+            ],
+            [
+              -71.394908,
+              -33.047099
+            ],
+            [
+              -71.392846,
+              -33.047238
+            ],
+            [
+              -71.39146,
+              -33.04786
+            ],
+            [
+              -71.390603,
+              -33.049039
+            ],
+            [
+              -71.387247,
+              -33.039338
+            ],
+            [
+              -71.387096,
+              -33.03889
+            ],
+            [
+              -71.385914,
+              -33.037948
+            ],
+            [
+              -71.383991,
+              -33.037705
+            ],
+            [
+              -71.382436,
+              -33.037617
+            ],
+            [
+              -71.380473,
+              -33.03706
+            ],
+            [
+              -71.377917,
+              -33.037938
+            ],
+            [
+              -71.399517,
+              -33.041357
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

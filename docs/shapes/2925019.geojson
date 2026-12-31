@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "titulo": "CVE 2925019 MINISTERIO DE AGRICULTURA S",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925019.pdf",
+        "fecha": "2026-12-31",
+        "vertice_count": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.841253,
+              -33.248611
+            ],
+            [
+              -76.841253,
+              -33.248611
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
